@@ -7,9 +7,9 @@ To use DHCP, we need to go into a server that we want as DHCP, and enable DHCP i
 
 The IP helper address is the address of your DHCP server. We need to direct traffic to and from it. DHCP assignment works fine across switches with vlans in the database, but we'll need to cross routers. DHCP is a broadcast, so we need to direct the router to the DHCP server on each VLAN so that our computers and servers can reach it, and so it can assign IP addresses. On your server, do the following.
 
-`Switch(config)#interface vlan 100 #we switch to a vlan interface to edit it'
+`Switch(config)#interface vlan 100 #we switch to a vlan interface to edit it`
 
-'Switch(config-if)#ip helper-address 10.7.7.2 #we direct the router to our DHCP server`
+`Switch(config-if)#ip helper-address 10.7.7.2 #we direct the router to our DHCP server`
 
 ## DNS
 
