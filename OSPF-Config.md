@@ -1,0 +1,1 @@
+Once you have interfaces done, OSPF is simple to do! In config, start with `router ospf 1` to edit OSPF. Next, we enter our addresses into the table, like so: `network (network addr) (wildcard) area (area number, normally 0)`.
